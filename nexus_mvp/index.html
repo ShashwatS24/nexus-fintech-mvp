@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>NEXUS MVP</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>NEXUS Wallet Simulator</h1>
+
+    <div class="card">
+      <input type="number" id="amount" placeholder="Enter amount (₹)" />
+      <button onclick="makePayment()">Pay Bill</button>
+    </div>
+
+    <div class="card">
+      <h2>Total Coins: <span id="coins">0</span></h2>
+      <p class="conversion">💱 Conversion: 10 Coins = ₹1</p>
+    </div>
+
+    <div class="card">
+      <label>Trust Score: <span id="scoreValue">50</span></label>
+      <input type="range" min="0" max="100" value="50" id="trustScore" oninput="updateScore(this.value)">
+    </div>
+
+    <div class="wallets">
+      <div class="wallet yellow">
+        <h3>🟡 Yellow Wallet</h3>
+        <p id="yellow">0</p>
+        <p class="rupee">₹<span id="yellowRupee">0</span></p>
+        <small>Restricted (In-App Only)</small>
+
+        <input type="number" id="yellowInput" placeholder="Enter ₹ amount" />
+        <button onclick="useYellow()">Use</button>
+      </div>
+
+      <div class="wallet green">
+        <h3>🟢 Green Wallet</h3>
+        <p id="green">0</p>
+        <p class="rupee">₹<span id="greenRupee">0</span></p>
+        <small>Fully Usable</small>
+
+        <input type="number" id="greenInput" placeholder="Enter ₹ amount" />
+        <button onclick="useGreen()">Use</button>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button class="success" onclick="paymentSuccess()">Simulate Success</button>
+      <button class="fail" onclick="paymentFail()">Simulate Failure</button>
+    </div>
+
+    <div class="card">
+      <h3>Transaction History</h3>
+      <ul id="history"></ul>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

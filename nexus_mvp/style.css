@@ -1,0 +1,122 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 600px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.card {
+  background: #1e293b;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+input {
+  padding: 10px;
+  width: 65%;
+  border-radius: 5px;
+  border: none;
+  margin-right: 10px;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.wallets {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.wallet {
+  flex: 1;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+.yellow {
+  background: #FFD54F;
+  color: black;
+}
+
+.green {
+  background: #66BB6A;
+  color: black;
+}
+
+.wallet input {
+  width: 80%;
+  padding: 6px;
+  margin-top: 8px;
+}
+
+.wallet button {
+  margin-top: 6px;
+}
+
+.rupee {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.conversion {
+  font-size: 14px;
+  color: #cbd5f5;
+}
+
+.success {
+  background: #22c55e;
+  color: white;
+}
+
+.fail {
+  background: #ef4444;
+  color: white;
+}
+
+#history {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+  max-height: 150px;
+  overflow-y: auto;
+}
+
+#history li {
+  background: #334155;
+  margin-bottom: 6px;
+  padding: 8px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.card {
+  background: #1e293b;
+  padding: 15px;
+  border-radius: 16px;
+  margin-bottom: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+button {
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
